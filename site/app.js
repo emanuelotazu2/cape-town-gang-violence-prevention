@@ -27,7 +27,6 @@
     return "es";
   }
   let lang = initialLang();
-  const arrivedIn = lang;
   const cache = {};
   function load(l) {
     if (!cache[l]) {
@@ -37,14 +36,12 @@
     return cache[l];
   }
 
-  let fromPortfolio = false;
-  try { fromPortfolio = /^(www\.)?emanuelotazu\.com$/.test(new URL(document.referrer).hostname); } catch (e) { /* no referrer */ }
-  document.querySelectorAll("[data-back]").forEach((a) => {
-    a.addEventListener("click", (e) => {
-      // return to the same spot of the portfolio, unless the reader switched language here
-      if (fromPortfolio && lang === arrivedIn && history.length > 1) { e.preventDefault(); history.back(); }
-    });
-  });
+  // "Back to portfolio" is a plain link (no history.back()): to this project's card on the home page,
+  // or in "All projects" when the portfolio sent ?pag=todos. The portfolio adds the #cape-town anchor.
+  const fromArchive = new URLSearchParams(location.search).get("pag") === "todos";
+  function backHref(l) { return HOME[l] + (fromArchive ? "archive.html" : "") + "#cape-town"; }
+  function updateBack() { document.querySelectorAll("[data-back]").forEach((a) => { a.href = backHref(lang); }); }
+  updateBack();
 
   function setMeta(sel, v) { const m = document.querySelector(sel); if (m && v) m.setAttribute("content", v); }
 
@@ -65,7 +62,7 @@
       if (d.attr[key] != null) n.setAttribute(attr, d.attr[key]);
     });
     document.querySelectorAll("[data-back]").forEach((a) => {
-      a.href = HOME[lang];
+      a.href = backHref(lang);
       const s = a.querySelector("span:not(.arr)");
       if (s) s.textContent = d.js.back;
     });
@@ -86,6 +83,7 @@
       u.searchParams.set("desde", l);
       history.replaceState(history.state, "", u.pathname + u.search + u.hash);
     }
+    updateBack();
     return load(l).then(apply)
       .catch(() => { /* keep the page as served (Spanish) */ })
       .finally(() => root.classList.remove("i18n-wait"));
