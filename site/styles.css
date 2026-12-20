@@ -58,7 +58,7 @@ h2 { font-size: clamp(1.8rem, 4.4vw, 2.6rem); margin: 0 0 .45em; }
 .h-l { background: var(--l-bg); color: var(--l-ink); --hi: var(--l-hi); align-items: flex-end; text-align: right; }
 .h-x { background: var(--x-bg); color: var(--x-ink); --hi: var(--x-hi); }
 .role { font: 500 .72rem/1.4 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--hi); margin: 0 0 18px; max-width: 22em; }
-.hq { font: italic 400 clamp(1.9rem, 4.6vw, 3.6rem)/1.08 var(--serif); margin: 0; max-width: 11em; letter-spacing: -.01em; }
+.hq { font: italic 400 clamp(1.6rem, 3.3vw, 2.75rem)/1.12 var(--serif); margin: 0; max-width: 14em; letter-spacing: -.01em; }
 .hq-en { font: .78rem/1.4 var(--mono); color: var(--hi); opacity: .75; margin: 14px 0 0; }
 .js-ready .half > * { opacity: 0; transform: translateY(12px); animation: rise .9s cubic-bezier(.2,.7,.2,1) forwards; }
 .js-ready .half > .hq { animation-delay: .15s; }
@@ -85,7 +85,7 @@ h2 { font-size: clamp(1.8rem, 4.4vw, 2.6rem); margin: 0 0 .45em; }
   .hero-split::after { display: none; }
   .half { padding: 28px 22px 30px; }
   .h-l { padding-top: 84px; align-items: flex-start; text-align: left; }
-  .hq { font-size: clamp(1.8rem, 8.4vw, 2.4rem); }
+  .hq { font-size: clamp(1.45rem, 6.4vw, 1.9rem); }
 }
 
 /* ---------- fotos ---------- */
