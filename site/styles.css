@@ -323,8 +323,11 @@ svg { display: block; overflow: visible; font-family: var(--sans); }
 /* ---------- pie ---------- */
 .site-footer { background: var(--night); padding: 40px 0 56px; color: var(--text-2); font: .86rem/1.6 var(--sans); }
 .site-footer .links { margin-top: 0; }
-.site-footer .links a { font: 500 .8rem var(--mono); color: var(--text); text-decoration: none; }
-.site-footer .links a:hover { text-decoration: underline; }
+.site-footer .links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-bottom: 26px; }
+.site-footer .links .back { min-height: 44px; padding: 0 18px; background: rgba(236, 232, 225, .06); }
+@media (hover: hover) { .site-footer .links .back:hover { background: rgba(236, 232, 225, .14); } }
+.site-footer .code-link { font: 500 .78rem var(--mono); color: var(--text-2); text-decoration: underline; text-underline-offset: 3px; }
+.site-footer .code-link:hover { color: var(--text); }
 .site-footer .fine { font-size: .76rem; color: var(--text-3); margin-top: 18px; }
 
 @media (prefers-reduced-motion: reduce) {
