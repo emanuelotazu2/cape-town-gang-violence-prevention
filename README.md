@@ -20,7 +20,7 @@ python3 -m http.server 8768 --directory site
 
 ## Estructura
 
-- `site/`: la página tal como se publica (`index.html`, `styles.css`, `app.js`, `favicon.svg`, `og.png`, `_headers`, `robots.txt`, `sitemap.xml`).
+- `site/`: la página tal como se publica (`index.html`, `styles.css`, `app.js`, `favicon.svg`, `og.png`, `img/` (fotos de Wikimedia Commons; autores y licencias debajo de cada foto y en el pie de página), `_headers`, `robots.txt`, `sitemap.xml`).
 - `tools/og.html`: fuente de la imagen para redes (`site/og.png`); el comando para regenerarla está en el archivo.
 - `wrangler.jsonc`: configuración de Cloudflare.
 
