@@ -332,3 +332,4 @@ svg { display: block; overflow: visible; font-family: var(--sans); }
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .voice, .js-ready .half > * { opacity: 1; transform: none; }
 }
+.refs-note { list-style: none; margin-top: 10px; font-style: italic; color: var(--ink-3); }
