@@ -47,7 +47,7 @@ h2 { font-size: clamp(1.8rem, 4.4vw, 2.6rem); margin: 0 0 .45em; }
 .back .arr { transition: transform .2s; }
 @media (hover: hover) { .back:hover { background: rgba(17, 19, 21, .8); } .back:hover .arr { transform: translateX(-3px); } }
 .back:active { transform: scale(.97); }
-.top-title { font: 500 .72rem var(--mono); letter-spacing: .05em; text-transform: uppercase; color: rgba(236, 232, 225, .7); }
+.top-title { margin-left: auto; font: 500 .72rem var(--mono); letter-spacing: .05em; text-transform: uppercase; color: rgba(236, 232, 225, .7); }
 @media (max-width: 600px) { .top-title { display: none; } }
 
 /* ---------- hero: dos paneles enfrentados ---------- */
@@ -348,3 +348,20 @@ svg { display: block; overflow: visible; font-family: var(--sans); }
 .coda p:not(.cq) { font-size: 1.05rem; line-height: 1.65; color: var(--ink-2); max-width: 640px; margin-left: auto; margin-right: auto; }
 .coda .coda-end { margin-top: 18px; font: italic 400 clamp(1.25rem, 2.8vw, 1.6rem)/1.35 var(--serif); color: var(--ink); }
 @media (max-width: 560px) { .coda-pair { grid-template-columns: 1fr; } }
+
+/* Language switch (ES | PT | EN) */
+.lang-switch { display: inline-flex; flex: none; border: 1px solid rgba(236, 232, 225, .18); border-radius: 6px; overflow: hidden;
+  background: rgba(17, 19, 21, .55); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+.topbar .lang-switch { margin-left: 12px; }
+@media (max-width: 600px) { .topbar .lang-switch { margin-left: auto; } }
+.lang-switch button { min-width: 40px; min-height: 38px; padding: 0 10px; border: 0; background: none; cursor: pointer;
+  font: 500 .74rem var(--mono); letter-spacing: .04em; color: rgba(236, 232, 225, .62); transition: background .2s, color .2s; }
+.lang-switch button + button { border-left: 1px solid rgba(236, 232, 225, .12); }
+.lang-switch button[aria-pressed="true"] { color: var(--text); background: rgba(236, 232, 225, .16); }
+@media (hover: hover) { .lang-switch button:not([aria-pressed="true"]):hover { color: var(--text); background: rgba(236, 232, 225, .08); } }
+.lang-switch button:focus-visible { outline: 2px solid var(--text); outline-offset: -2px; }
+.site-footer .lang-switch { margin-left: auto; }
+.no-js .lang-switch { display: none; }
+html.i18n-wait body { visibility: hidden; }
+/* In English the quotes are the report's originals: no translation note underneath */
+html[lang="en"] .orig, html[lang="en"] .hq-en { display: none; }

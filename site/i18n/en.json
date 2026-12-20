@@ -1,0 +1,384 @@
+{
+ "meta": {
+  "lang": "en",
+  "ogLocale": "en_US",
+  "title": "Two views on gang violence · Cape Town",
+  "description": "A comparative case study in Mitchells Plain (Cape Town, 2023): how a community leader and a former gang member think gang violence can be prevented.",
+  "ogTitle": "Two views on gang violence in Cape Town",
+  "ogDescription": "A community leader and a former gang member from Mitchells Plain talk about education, work, police and community. Comparative case study, 2023.",
+  "ogImageAlt": "Two facing panels, teal and clay, with the project title."
+ },
+ "js": {
+  "back": "Back to portfolio",
+  "langLabel": "Language",
+  "ctx": {
+   "big": "70%",
+   "claimCap": "of crimes in the Cape Flats: a much-repeated figure",
+   "claimStruck": "The evidence does not support it (Standing, 2005)",
+   "waffle1": "91 in every 100, racialized as “Coloured”",
+   "waffle2": "Mitchells Plain · Cape Town, 2011",
+   "law": [
+    {
+     "t": "RICO",
+     "s": "United States"
+    },
+    {
+     "t": "STEP Act",
+     "s": "California"
+    },
+    {
+     "t": "POCA, section 4",
+     "s": "South Africa"
+    }
+   ],
+   "barsTitle": "People racialized as “Coloured” in South Africa",
+   "pct": "{v}%",
+   "bar1": "of the prison population",
+   "bar2": "of the country’s population (approx.)",
+   "barsSource": "Source: Standing (2005), cited in the report.",
+   "voiceL": "Community leader",
+   "voiceX": "Former member",
+   "voicesQ": "What do those who live with the problem think?"
+  },
+  "roots": {
+   "ring": "Mistrust of the police",
+   "center": [
+    "Gang",
+    "violence"
+   ],
+   "edu": [
+    "Education"
+   ],
+   "job": [
+    "Lack of",
+    "jobs"
+   ],
+   "ineq": [
+    "Unequal",
+    "investment"
+   ]
+  },
+  "codebook": {
+   "see": "See it in the story →",
+   "cases": [
+    {
+     "name": "Case 1 · Community leader",
+     "themes": [
+      {
+       "t": "Community",
+       "subs": [
+        "Environment",
+        "Negotiating respect with the gangs",
+        "Gendered impacts",
+        "Territory"
+       ],
+       "pts": [
+        "Everyone in the community is connected: gang members were also born and raised there. Violence is learned from the environment, and poverty is a circumstance, not a trait of the people.",
+        "She does not approve of what the gangs do, but describes mutual respect with them.",
+        "In her view, girls and boys are affected differently: girls get involved in non-violent robbery, while boys take part in more violent and risky activities and are the most affected. The report notes that this binary view reflects the context of the conversation.",
+        "The worst conflicts come when one gang enters another’s territory. She is worried that some gangs buy houses above their value to gain power in the area."
+       ]
+      },
+      {
+       "t": "Police",
+       "subs": [
+        "Government policing",
+        "Community policing"
+       ],
+       "pts": [
+        "They distrust the local police station and look for other ways to report crimes that protect their safety and anonymity.",
+        "Mothers step in when a fight involves their children, and a women’s neighborhood watch patrols the area at night."
+       ]
+      },
+      {
+       "t": "Education",
+       "subs": [
+        "Early childhood education",
+        "Safety measures",
+        "Infrastructure",
+        "Beyond high school"
+       ],
+       "pts": [
+        "She values a government program with educators who go to homes to teach young children.",
+        "There are initiatives to help children get to school safely, and mothers wait at the gate to keep them away from the gangs.",
+        "There are not enough schools, classrooms are overcrowded, and there is no youth center like those in other areas.",
+        "Finishing high school is not enough, and many go to work out of necessity. She proposes training and work outside prison."
+       ]
+      },
+      {
+       "t": "Unemployment",
+       "subs": [
+        "Gangs providing jobs",
+        "Alternatives"
+       ],
+       "pts": [
+        "With so much unemployment, gangs are attractive because they offer income, above all through drug sales within the community.",
+        "The government should give them work and something to do; she mentioned the army as an example. For her, not everyone in the gangs is evil: they were taught to be."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Case 2 · Former member",
+     "themes": [
+      {
+       "t": "Police",
+       "subs": [
+        "Anti-Gang Unit and law enforcement",
+        "Prison"
+       ],
+       "pts": [
+        "He describes abuse by the Anti-Gang Unit and the army to obtain information. The city police do not beat people that way, but they are ineffective. There is also fear of court proceedings.",
+        "In prison, drugs came in through the guards, who were called “Masters”, a term with colonial weight according to the report. He proposes to “cut the capital”, but would not cooperate with the police because they guarantee no protection."
+       ]
+      },
+      {
+       "t": "Living as a gang member",
+       "subs": [],
+       "pts": [
+        "He talked about his time in the gang and things he did to gain status, which he is not proud of. Today he no longer takes part in activities such as selling drugs, and he wants to help the community."
+       ]
+      },
+      {
+       "t": "Poverty",
+       "subs": [],
+       "pts": [
+        "He sees a generational curse that can only be broken if the government, churches, businesses and organizations step in.",
+        "For him, hunger is the main source of violence. He complains that grants and pensions don’t arrive on time, and feels that “Coloured” communities are held to the rules more strictly."
+       ]
+      },
+      {
+       "t": "Education and religion",
+       "subs": [],
+       "pts": [
+        "He proposes workshops and after-school activities to learn to read, write and work with one’s hands.",
+        "Gangs respect religious groups and leave alone the young people who take part in them."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "html": {
+  "k001": "Two views · Cape Town",
+  "k002": "Interview 1 · Community leader",
+  "k004": "Interview 2 · Former gang member",
+  "k006": "Mitchells Plain, Cape Town · 2023",
+  "k007": "How can gang violence be prevented?",
+  "k008": "A <span class=\"hl-l\">community leader</span> and a <span class=\"hl-x\">former gang member</span> start from opposite places and reach a similar diagnosis: the problem begins long before the violence.",
+  "k009": "2 cases <span>·</span> ~60 min per interview <span>·</span> 3 triangulated sources <span>·</span> 3 root problems",
+  "k010": "By <a href=\"https://emanuelotazu.com/en/\">Emanuel Otazu</a> · University of Cape Town",
+  "k011": "Part 1 · The context, in the study’s voice",
+  "k012": "A problem that is poorly measured and tackled from the outside",
+  "k013": "The Cape Peninsula seen from the International Space Station. Between the mountain and False Bay lies the Cape Flats plain, where Mitchells Plain is.",
+  "k014": "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Cape_of_Good_Hope_Iss059e078303_lrg.jpg\">NASA / ISS</a>, public domain.",
+  "k015": "“Up to 70%”",
+  "k016": "It is often said that gangs commit up to 70% of the crimes in the Cape Flats, in Cape Town (Van der Linde, 2018).",
+  "k017": "But there is little evidence for that figure: it is hard to define what a “gang-related” crime is, and harder still to count them. Other studies argue that most crimes in the region cannot be attributed to gangs (Standing, 2005).",
+  "k018": "Since the end of apartheid, the number of gangs has stayed relatively stable, while the number of crimes has <strong>risen and fallen sharply</strong> from year to year.",
+  "k019": "For Standing (2005), this suggests that the idea that gangs cause most crimes does not come from the evidence but from political discourse.",
+  "k020": "Estimates of how many people belong to gangs in the Cape Flats (between 80,000 and 100,000, according to figures cited by Kinnes, 2000, and Pinnock, 1984) are not recent and should be read with care.",
+  "k021": "Mitchells Plain",
+  "k022": "The study took place in Mitchells Plain, one of the largest communities built solely to house families forcibly removed from Cape Town under the <em>Group Areas Act</em>. The apartheid government created it in the 1970s as a “Coloured” township.",
+  "k023": "Today, <strong>91%</strong> of its population is racialized as “Coloured” (City of Cape Town, 2011). Families remain concerned about gang violence (Hoosain, 2018).",
+  "k024": "On the word “Coloured”",
+  "k025": "It is a racial category created by apartheid for people of mixed ancestry. Many consider it offensive and a way of “de-Africanizing” the identity of Indigenous South Africans; others have reclaimed it with a positive meaning, and there is no accepted alternative.",
+  "k026": "The study uses it, though it is not ideal, to name the particular experiences and challenges of people racialized this way.",
+  "k027": "The state’s response",
+  "k028": "Section 4 of the 1998 Prevention of Organised Crime Act (POCA) made membership of a street gang a crime. It was modeled on two US laws: RICO (1970) and California’s STEP Act (1988).",
+  "k029": "At the center of that policy is the idea that gangs are something foreign that has to be <strong>“removed”</strong> for society to improve.",
+  "k030": "Without a clear definition of what a gang is, that policy can end up criminalizing working-class “Coloured” men, who are already overrepresented in prisons.",
+  "k031": "18% and 9%",
+  "k032": "“Coloured” people made up 18% of the prison population and about 9% of the country’s population (Standing, 2005). Prisons are also already overcrowded.",
+  "k033": "2005 figures, cited in the report.",
+  "k034": "Experts agree that policies should target the overall development of neighborhoods: housing, health, mobility, education (Jensen, 2010; Standing, 2005).",
+  "k035": "But the ideas of the people who live with the problem are rarely taken into account. So the study asked: <strong>how are the views of a community member and a former gang member on preventing violence alike, and how do they differ?</strong>",
+  "k036": "Part 2 · Who is speaking",
+  "k037": "Two cases, two places in the community",
+  "k038": "Both are adults, live in Mitchells Plain and have known gang violence up close for at least five years. They were chosen on purpose because their experiences are very different.",
+  "k039": "<i></i>Case 1",
+  "k040": "A community leader",
+  "k041": "She holds a leadership role among her neighbors and speaks as a mother and a neighbor: about schools, the police and how people live alongside the gangs.",
+  "k042": "<i></i>Case 2",
+  "k043": "A former gang member",
+  "k044": "He was born and raised in Mitchells Plain, joined a gang when he was young and left at least a year ago. He says he comes from a family with good values and that he is who he is because of the choices he made.",
+  "k045": "To protect their identities, this page uses no names or pseudonyms and leaves out personal details. Quotes appear exactly as they are in the report.",
+  "k046": "Part 3 · Two views",
+  "k047": "Theme by theme, side by side",
+  "k048": "The interviews did not use the same questions, but they revolved around the same themes.",
+  "k049": "Why they join",
+  "k050": "Living together",
+  "k051": "Police",
+  "k052": "Education",
+  "k053": "Work and poverty",
+  "k054": "Religion",
+  "k055": "What is needed",
+  "k056": "<i></i>Community leader",
+  "k057": "<i></i>Former member",
+  "k058": "Theme 01",
+  "k059": "Why young people join a gang",
+  "k060": "<i></i>Community leader",
+  "k061": "For her, violence is not something people are born with: <strong>it is learned from the environment</strong>. If the father is in a gang, the son sometimes follows, because “there is nothing for him outside”. Young people are trying to meet a need, material or emotional.",
+  "k063": "Original in English",
+  "k064": "<i></i>Former member",
+  "k065": "He also talks about something that is inherited. He calls it a <strong>generational curse</strong>, and believes the family alone is not enough to break it.",
+  "k067": "Original in English",
+  "k068": "<b>In common:</b> both see a cycle that repeats across generations and comes from the environment, not from the people.",
+  "k069": "Theme 02",
+  "k070": "Living together: neither rejection nor acceptance",
+  "k071": "<i></i>Community leader",
+  "k072": "She does not approve of what the gangs do, but describes a <strong>negotiated respect</strong>: they have known each other since childhood, because gang members were also born and raised in the community. The worst conflicts, she says, come when one gang enters another’s territory.",
+  "k074": "Original in English",
+  "k075": "<i></i>Former member",
+  "k076": "He talked about his life in the gang and about things he did to gain status and respect, which he says he is <strong>not proud of</strong>. Today he no longer takes part in activities such as selling drugs.",
+  "k077": "He also said he loves sharing and helping the community however he can, and that he wants to be remembered as someone who did good. Between the gang and the community there is disagreement, but also care.",
+  "k078": "<b>In common:</b> the relationship between the community and the gangs is a web of ties, not a border between “them” and “us”.",
+  "k079": "Theme 03",
+  "k080": "Police and justice: mistrust",
+  "k081": "<i></i>Community leader",
+  "k082": "When they want to report something, such as drug dealing near a school, <strong>they avoid the local police station</strong> and look for other channels that protect their safety and anonymity.",
+  "k084": "Original in English",
+  "k085": "Meanwhile, the women look out for one another: mothers step in when a fight involves their children, before the violence spreads, and a women’s neighborhood watch patrols the area at night.",
+  "k086": "<i></i>Former member",
+  "k087": "He described <strong>abuse by the Anti-Gang Unit</strong> to extract information from people assumed to be linked to gangs. He makes a distinction: the city police do not beat people that way, but he finds them ineffective and hard to deal with.",
+  "k088": "From prison, he recalls that drugs came in through the guards themselves. For him the solution is to <strong>“cut the capital”</strong>, the drug money, but talking to the police is not safe, because it guarantees no protection.",
+  "k090": "Original in English",
+  "k091": "<b>In common:</b> both see a police force that does not protect those who cooperate, and a system geared more to punishment than to rehabilitation.",
+  "k092": "Theme 04",
+  "k093": "Education: schools, workshops and a place to go",
+  "k094": "<i></i>Community leader",
+  "k095": "There are not enough schools and classrooms are overcrowded. She values a government program in which educators go to homes to teach young children, so they don’t have to cross violent areas. Finishing high school is not enough either: many go to work because of poverty at home.",
+  "k097": "Original in English",
+  "k098": "<i></i>Former member",
+  "k099": "For him education is key, especially <strong>after-school activities</strong> where children learn practical skills. When a mother cannot look after her children, they end up finding ways to survive on their own.",
+  "k101": "Original in English",
+  "k102": "<b>In common:</b> formal and informal education, with spaces outside school hours to learn skills.",
+  "k103": "Theme 05",
+  "k104": "Work and poverty",
+  "k105": "<i></i>Community leader",
+  "k106": "With so much unemployment, gangs attract young people because they <strong>offer income</strong>, above all in the drug trade. But she insists that poverty is a circumstance, not a trait of the people.",
+  "k108": "Original in English",
+  "k109": "<i></i>Former member",
+  "k110": "He puts <strong>hunger</strong> at the center: if people had enough food, they would not need to join a gang to survive. And he complains about a government that does not deliver: child grants and pensions don’t arrive on time, and he feels “Coloured” communities are held to the rules more strictly.",
+  "k112": "Original in English",
+  "k113": "<b>In common:</b> the lack of work and resources pushes people toward gangs, and they feel the state invests less in their community than in others.",
+  "k114": "Theme 06",
+  "k115": "Religion: a boundary that is respected",
+  "k116": "<i></i>Community leader",
+  "k117": "In her interview, religion did not come up as a theme of its own.",
+  "k118": "<i></i>Former member",
+  "k119": "Gangs <strong>respect religious groups</strong>: they wait until their activities are over before fighting, and they leave alone a young person who is involved in them.",
+  "k121": "Original in English",
+  "k122": "<b>A difference:</b> religious organizations appear as a protected space only in the former member’s view.",
+  "k123": "Theme 07",
+  "k124": "If they were the government",
+  "k125": "<i></i>Community leader",
+  "k126": "She would give them <strong>work and training outside prison</strong>. For her, prison is not the solution: there is talent that never had a place to develop. Among other examples of work, she mentioned the army.",
+  "k128": "Original in English",
+  "k129": "<i></i>Former member",
+  "k130": "He calls for <strong>many actors to step in at once</strong>: the government, churches, businesses and organizations. And he proposes going after the money that sustains the gangs, instead of only pursuing their members.",
+  "k131": "Workshops, food and resources that arrive on time: his proposals target causes, not symptoms.",
+  "k132": "<b>In common:</b> neither proposes more punishment. Both ask for opportunities, and that is the starting point for what follows.",
+  "k133": "What emerges when the two views come together",
+  "k134": "False Bay from Monwabisi beach, on the Cape Flats coast.",
+  "k135": "Photo: <a href=\"https://commons.wikimedia.org/wiki/File:Monwabisi_Beach_Resort,_False_Bay.jpg\">Julie Anne Workman</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/deed.en\">CC BY-SA 3.0</a>.",
+  "k136": "Part 4 · What they share",
+  "k137": "Three root problems, connected to each other",
+  "k138": "Bringing the two interviews together with the observation in the community and the document analysis, three problems emerge that feed into one another. Around them, a police force nobody trusts.",
+  "k139": "<i class=\"r-edu\"></i>Access to education",
+  "k140": "Formal and informal. The study proposes investing in more educational infrastructure, opening study opportunities beyond high school and offering after-school activities to learn new skills.",
+  "k141": "<i class=\"r-job\"></i>Unemployment",
+  "k142": "Creating jobs not only for the general population but also as part of a comprehensive exit process for people leaving a gang, with real alternatives to start a new life.",
+  "k143": "<i class=\"r-ineq\"></i>Unequal resources and investment",
+  "k144": "The community feels that neighboring areas receive more resources and are not held to the rules as strictly. The study proposes urgently directing resources to education, jobs and fighting food scarcity.",
+  "k145": "<i class=\"r-police\"></i>Around them: the police",
+  "k146": "A police force people do not trust to report crimes or share information, and a system that puts punishment ahead of rehabilitation. The study proposes reviewing how the police work and prioritizing rehabilitation.",
+  "k147": "Part 5 · What it means",
+  "k148": "Gangs do not come from outside",
+  "k149": "They were born in the community",
+  "k150": "Most gang members were born and raised in the community. That is why there is negotiated respect and a degree of mutual care, even amid disagreement.",
+  "k151": "“Removing” them is not enough",
+  "k152": "Treating gangs as something foreign to be eliminated ignores that social web and the reasons why people join a gang.",
+  "k153": "Causes, not symptoms",
+  "k154": "Preventing violence means addressing the socioeconomic context: education, work and resources, rather than surface-level policies.",
+  "k155": "Rehabilitation before punishment",
+  "k156": "The study concludes that the police and the justice system put punishment ahead of rehabilitation, and often fail to follow the very laws they are meant to enforce.",
+  "k159": "She looks from the community that lives alongside the gangs; he looks from the inside. She says young people join because they are looking for something they cannot find elsewhere. He says that, unless someone steps in, the cycle passes from parents to children.",
+  "k160": "From opposite places they reach the same point: prevention means getting there first, with what young people now go looking for in a gang.",
+  "k162": "Field notebook",
+  "k163": "Mitchells Plain · 2023",
+  "k164": "Method",
+  "k165": "How it was done",
+  "k166": "2 interviews, ~60 min each",
+  "k167": "A comparative, exploratory, qualitative case study. Each person is a “case”: two extreme cases were chosen for their unique experiences (Yin, 2014), to compare their views on prevention.",
+  "k168": "The themes that emerged in each interview",
+  "k169": "This is how the report’s thematic analysis was organized. Tap a theme to read the summary.",
+  "k170": "coded in Atlas.ti",
+  "k171": "Design and participants",
+  "k172": "<strong>Three triangulated sources:</strong> two semi-structured interviews of about 60 minutes, participant observation in Mitchells Plain and document analysis (public policies on gangs and government statements).",
+  "k173": "<strong>Purposive sampling.</strong> Inclusion criteria: living in Mitchells Plain for at least 5 years, having been exposed to gang violence (directly or indirectly) for at least 5 years, being 18 or older, and being either a former gang member (out of the gang for at least a year) or a community member in a leadership role.",
+  "k174": "Because the two people are so different, the questions were not the same, but both interviews covered the same themes.",
+  "k175": "During the participant observation I kept a field journal on the physical, cultural and social features of the community, with a reflexivity section.",
+  "k176": "Analysis",
+  "k177": "The interviews were audio-recorded, transcribed with Pinpoint (Google) and coded in Atlas.ti using thematic analysis.",
+  "k178": "First, the relevant ideas in each interview were identified without a rigid framework (Kawulich and Holland, 2012); they were then grouped into themes and patterns about violence prevention.",
+  "k179": "The documents were analyzed with the same thematic approach. In the observation, sociocultural behavior was related to the physical environment (Kawulich, 2005).",
+  "k180": "Ethics and data care",
+  "k181": "The study was approved by the research ethics committee of the Department of Social Work and Social Development at the University of Cape Town before fieldwork began.",
+  "k182": "Both participants signed an informed consent form. Pseudonyms were used and the data were de-identified during analysis. As a thank-you for their time, they were offered lunch during the interview.",
+  "k183": "Talking about these topics can be painful: each participant’s space, agency and comfort were respected throughout.",
+  "k184": "<strong>On this page</strong> there are no names or pseudonyms, and no details that could identify anyone: personal information, specific places and accounts of particular events were left out. Quotes are reproduced from the report. No recordings or transcripts are published.",
+  "k185": "Reflexivity",
+  "k186": "As a Latin American foreigner, I do not share the lived experience of the community I worked with, even if there are similarities, and that may have influenced every stage of the research. My reading of the topic was also shaped by the academic literature, much of which was written from the outside, by people who do not live with gang-related problems.",
+  "k187": "Limitations",
+  "k188": "The sample is very small and was chosen purposively, so the findings cannot be generalized.",
+  "k189": "The study focused on adults and may leave out the perspective of young people, who are the most exposed.",
+  "k190": "Two focus groups with adults from Mitchells Plain were also held, but for lack of time they were not included in the analysis.",
+  "k191": "References",
+  "k192": "Axster, S., Danewid, I., Goldstein, A., Mahmoudi, M., Tansel, C. B., &amp; Wilcox, L. (2021). Colonial lives of the carceral archipelago: Rethinking the neoliberal security state. <em>International Political Sociology</em>, 15(3), 415–439.",
+  "k194": "City of Cape Town (2013). <em>2011 Census suburb: Mitchells Plain</em>. Strategic Development Information and GIS Department. (2011 census data.)",
+  "k196": "Gastrow, P. (1998). <em>Organised crime in South Africa: An assessment of its nature and origins</em> (Monograph 28). Institute for Security Studies.",
+  "k200": "Kinnes, I. (2000). <em>From urban street gangs to criminal empires: The changing face of gangs in the Western Cape</em> (Monograph 48). Institute for Security Studies.",
+  "k203": "Patton, M. Q. (1990). <em>Qualitative evaluation and research methods</em> (2nd ed.). SAGE.",
+  "k206": "van der Linde, D. C. (2018). <em>Criminal gang activities: A critical and comparative analysis of the statutory framework under South African criminal law</em> [Doctoral dissertation, LLD]. Stellenbosch University.",
+  "k207": "van der Westhuizen, M., &amp; Gawulayo, S. (2021). Youths in gangs on the Cape Flats: if not in gangs, then what? <em>Social Work</em>, 57(1), 118–132.",
+  "k208": "Yin, R. K. (2009). <em>Case study research: Design and methods</em> (4th ed.). SAGE.",
+  "k209": "Code on GitHub",
+  "k210": "Based on the final report “Insights into Gang-based Violence Prevention” (June 2023), a Directed Study Project of the Macalester–Pomona–Swarthmore program at the University of Cape Town, supervised by Shanaaz Hoosain (Department of Social Work and Social Development).",
+  "k211": "Photos from Wikimedia Commons, under open licenses: NASA / ISS (public domain) and Julie Anne Workman (CC BY-SA 3.0). None is from Mitchells Plain or shows the people in the study.",
+  "k212": "Thanks to the two people who shared their experiences, and to the Mitchells Plain community for its openness.",
+  "k003": "“Maybe they look for what they don't get in the house.”",
+  "k005": "“The children start to get into the same thing, that's a generational curse.”",
+  "k062": "“They looking for something. No… maybe they look for money. Maybe they look for friendships. Maybe they look for what they don't get in the house…, they look for something to be comfortable with and that's how they pull in the young guys”",
+  "k066": "“The children start to get into the same thing, that's a generational curse. So to break that cycle government needs to step in, or churches need to step in, or private companies and organizations. Otherwise, we'll never come right. Otherwise, that curse will fall on the Western Cape forever.”",
+  "k073": "“So we are a tight community. We know when to get involved and we know where to step back. So lots of respect from the gangsters and from the neighborhood … That's what we do because we are protecting them also and they protect our territory, even if we [are] sleep[ing]”",
+  "k083": "“…we don't go to this police station where everybody knows them.”",
+  "k089": "“…to give that information to a Cop I won’t, because they can't provide for me, no protection.”",
+  "k096": "“There's no resources here, for the youth. No Youth Center… […] There is no resources here that's why they are going into drugs and things like that. There's no work available.”",
+  "k100": "“Workshops with them…after school activities so that the children can read and write, then they can learn on how to do stuff with their hands”",
+  "k107": "“This is not a poor area because I don't think we are poor, we are not poor, it is only the circumstances in every house…my people think they are poor, but they are not poor”",
+  "k111": "“because only way to break that is by food, food is the main source of the violence.”",
+  "k120": "“They see when you are religious and they respect that, they don't interfere with you like that…They respect the church people and the Muslim people because at least they got that bit of humanity because everybody must run to God, you can't be alone, you need spiritual connection with someone to make it through life”",
+  "k127": "“…if I was the government, I would really love to do that, to put them somewhere where they are not in the prison, so in that way they can have freedom to learn […] because I think there's a lot of people here who's really talented but they dont have the skills or place to go, they dont know how or where, that’s the problem”",
+  "k157": "“Maybe they look for what they don't get in the house.”",
+  "k158": "“The children start to get into the same thing, that's a generational curse.”",
+  "k193": "Baderoon, G. (2018). Surplus, excess, dirt: slavery and the production of disposability in South Africa. <em>Social Dynamics</em>, 44(2), 257–272.",
+  "k195": "Eisner, E. W. (1991). <em>The enlightened eye: Qualitative inquiry and the enhancement of educational practice</em>. Macmillan.",
+  "k197": "Hoosain, S. (2018). Decolonising social work research with families experiencing intergenerational trauma. <em>Southern African Journal of Social Work and Social Development</em>, 30(1).",
+  "k198": "Jensen, S. (2010). The security and development nexus in Cape Town: War on gangs, counterinsurgency and citizenship. <em>Security Dialogue</em>, 41(1), 77–97.",
+  "k199": "Kawulich, B. B. (2005). Participant observation as a data collection method. <em>Forum: Qualitative Social Research</em>, 6(2), art. 43.",
+  "k201": "Krefting, L. (1991). Rigor in qualitative research: The assessment of trustworthiness. <em>American Journal of Occupational Therapy</em>, 45(3), 214–222.",
+  "k202": "Leggett, T. (2004). Still marginal: Crime in the coloured community. <em>South African Crime Quarterly</em>, 7.",
+  "k204": "Pinnock, D. (1984). <em>The brotherhoods: Street gangs and state control in Cape Town</em>. David Philip.",
+  "k205": "Standing, A. (2005). The threat of gangs and anti-gangs policy: Policy discussion paper. <em>Institute for Security Studies Papers</em>, 116.",
+  "k213": "Tap each problem to see what the study proposes."
+ },
+ "attr": {
+  "a_img_iss": "The Cape Peninsula seen from space: the city, the Cape Flats plain and the two bays.",
+  "a_themes_nav": "Themes",
+  "a_img_bay": "Panorama of the bay, with waves, a jetty and mountains under clouds.",
+  "a_roots": "Diagram: education, unemployment and unequal public investment, connected to each other and surrounded by mistrust of the police.",
+  "a_coda": "Closing"
+ }
+}

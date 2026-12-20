@@ -1,0 +1,383 @@
+{
+ "meta": {
+  "lang": "pt",
+  "ogLocale": "pt_BR",
+  "title": "Dois olhares sobre a violência das gangues · Cidade do Cabo",
+  "description": "Estudo de casos comparativo em Mitchells Plain (Cidade do Cabo, 2023): o que pensam uma líder comunitária e um ex-membro de uma gangue sobre como prevenir a violência.",
+  "ogTitle": "Dois olhares sobre a violência das gangues na Cidade do Cabo",
+  "ogDescription": "Uma líder comunitária e um ex-membro de uma gangue de Mitchells Plain falam de educação, trabalho, polícia e comunidade. Estudo de casos comparativo, 2023.",
+  "ogImageAlt": "Dois painéis frente a frente, verde-azulado e argila, com o título do projeto."
+ },
+ "js": {
+  "back": "Voltar ao portfólio",
+  "langLabel": "Idioma",
+  "ctx": {
+   "big": "70%",
+   "claimCap": "dos crimes de Cape Flats: um número muito repetido",
+   "claimStruck": "A evidência não o sustenta (Standing, 2005)",
+   "waffle1": "91 em cada 100, racializados como “Coloured”",
+   "waffle2": "Mitchells Plain · Cidade do Cabo, 2011",
+   "law": [
+    {
+     "t": "RICO",
+     "s": "Estados Unidos"
+    },
+    {
+     "t": "Lei STEP",
+     "s": "Califórnia"
+    },
+    {
+     "t": "POCA, seção 4",
+     "s": "África do Sul"
+    }
+   ],
+   "barsTitle": "Pessoas racializadas como “Coloured” na África do Sul",
+   "pct": "{v}%",
+   "bar1": "da população carcerária",
+   "bar2": "da população do país (aprox.)",
+   "barsSource": "Fonte: Standing (2005), citado no relatório.",
+   "voiceL": "Líder comunitária",
+   "voiceX": "Ex-membro",
+   "voicesQ": "O que pensam aqueles que vivem o problema?"
+  },
+  "roots": {
+   "ring": "Desconfiança na polícia",
+   "center": [
+    "Violência",
+    "das gangues"
+   ],
+   "edu": [
+    "Educação"
+   ],
+   "job": [
+    "Desemprego"
+   ],
+   "ineq": [
+    "Desigualdade",
+    "de investimento"
+   ]
+  },
+  "codebook": {
+   "see": "Ver no relato →",
+   "cases": [
+    {
+     "name": "Caso 1 · Líder comunitária",
+     "themes": [
+      {
+       "t": "Comunidade",
+       "subs": [
+        "Ambiente",
+        "Respeito negociado com as gangues",
+        "Impactos de gênero",
+        "Território"
+       ],
+       "pts": [
+        "Todos no bairro estão ligados: os membros das gangues também nasceram e cresceram ali. A violência se aprende no ambiente, e a pobreza é uma circunstância, não uma característica das pessoas.",
+        "Ela não aprova o que as gangues fazem, mas descreve um respeito mútuo com elas.",
+        "Segundo ela, meninas e meninos são afetados de forma diferente: as meninas se envolvem em roubos sem violência e os meninos em atividades mais violentas e arriscadas, e são os mais afetados. O relatório esclarece que esse olhar binário reflete o contexto da conversa.",
+        "Os conflitos mais fortes aparecem quando uma gangue entra no território de outra. Preocupa-a que algumas comprem casas acima do valor para ganhar poder na área."
+       ]
+      },
+      {
+       "t": "Polícia",
+       "subs": [
+        "Polícia estatal",
+        "Policiamento comunitário"
+       ],
+       "pts": [
+        "Desconfiam da delegacia local e buscam outros caminhos para denunciar que protejam sua segurança e seu anonimato.",
+        "As mães intervêm quando uma briga envolve seus filhos, e uma ronda de mulheres percorre o bairro à noite."
+       ]
+      },
+      {
+       "t": "Educação",
+       "subs": [
+        "Educação infantil",
+        "Medidas de segurança",
+        "Infraestrutura",
+        "Depois do ensino médio"
+       ],
+       "pts": [
+        "Valoriza um programa do governo com educadores que vão às casas ensinar as crianças pequenas.",
+        "Há iniciativas para que as crianças cheguem à escola em segurança, e as mães esperam no portão para afastá-las das gangues.",
+        "Faltam escolas, as salas estão superlotadas e não há um centro de juventude como os de outras áreas.",
+        "Terminar o ensino médio não basta, e muitos vão trabalhar por necessidade. Ela propõe formação e trabalho fora da prisão."
+       ]
+      },
+      {
+       "t": "Desemprego",
+       "subs": [
+        "Gangues que dão trabalho",
+        "Alternativas"
+       ],
+       "pts": [
+        "Com tanto desemprego, as gangues atraem porque oferecem renda, sobretudo na venda de drogas dentro do bairro.",
+        "O governo deveria dar a eles trabalho e algo para fazer; ela mencionou o exército como exemplo. Para ela, nem todos nas gangues são maus: foram ensinados a ser."
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Caso 2 · Ex-membro",
+     "themes": [
+      {
+       "t": "Polícia",
+       "subs": [
+        "Unidade antigangues e forças de segurança",
+        "Prisão"
+       ],
+       "pts": [
+        "Descreve maus-tratos da unidade antigangues e do exército para obter informações. A polícia municipal não bate dessa forma, mas é ineficaz. Também há medo dos processos judiciais.",
+        "Na prisão, as drogas entravam pelos guardas, chamados de “Masters” (senhores), um termo com carga colonial segundo o relatório. Ele propõe “cortar o capital”, mas não colaboraria com a polícia porque ela não garante proteção."
+       ]
+      },
+      {
+       "t": "Viver na gangue",
+       "subs": [],
+       "pts": [
+        "Falou da sua passagem pela gangue e de coisas que fez para ganhar status, das quais não tem orgulho. Hoje não participa mais de atividades como a venda de drogas e quer ajudar a comunidade."
+       ]
+      },
+      {
+       "t": "Pobreza",
+       "subs": [],
+       "pts": [
+        "Vê uma maldição geracional que só se quebra se o governo, as igrejas, as empresas e as organizações intervierem.",
+        "Para ele, a fome é a principal fonte da violência. Reclama que os pagamentos e as pensões não chegam a tempo, e sente que das comunidades “Coloured” se exige o cumprimento das regras com mais rigor."
+       ]
+      },
+      {
+       "t": "Educação e religião",
+       "subs": [],
+       "pts": [
+        "Propõe oficinas e atividades extracurriculares para aprender a ler, escrever e trabalhar com as mãos.",
+        "As gangues respeitam os grupos religiosos e não se metem com os jovens que participam deles."
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "html": {
+  "k001": "Dois olhares · Cidade do Cabo",
+  "k002": "Entrevista 1 · Líder comunitária",
+  "k003": "“Talvez eles procurem o que não têm em casa.”",
+  "k004": "Entrevista 2 · Ex-membro de uma gangue",
+  "k005": "“As crianças começam a se envolver com a mesma coisa: é uma maldição geracional.”",
+  "k006": "Mitchells Plain, Cidade do Cabo · 2023",
+  "k007": "Como se previne a violência das gangues?",
+  "k008": "Uma <span class=\"hl-l\">líder comunitária</span> e um <span class=\"hl-x\">ex-membro de uma gangue</span> chegam, de lugares opostos, a um diagnóstico parecido: o problema começa muito antes da violência.",
+  "k009": "2 casos <span>·</span> ~60 min por entrevista <span>·</span> 3 fontes trianguladas <span>·</span> 3 problemas de fundo",
+  "k010": "Por <a href=\"https://emanuelotazu.com/pt/\">Emanuel Otazu</a> · University of Cape Town",
+  "k011": "Parte 1 · O contexto, na voz do estudo",
+  "k012": "Um problema que se mede mal e se combate de fora",
+  "k013": "A península do Cabo vista da Estação Espacial Internacional. Entre a montanha e a baía False Bay se estende a planície de Cape Flats, onde fica Mitchells Plain.",
+  "k014": "Foto: <a href=\"https://commons.wikimedia.org/wiki/File:Cape_of_Good_Hope_Iss059e078303_lrg.jpg\">NASA / ISS</a>, domínio público.",
+  "k015": "“Até 70%”",
+  "k016": "Costuma-se dizer que as gangues cometem até 70% dos crimes de Cape Flats, na Cidade do Cabo (Van der Linde, 2018).",
+  "k017": "Mas o número tem pouca evidência: é difícil definir o que é um crime “de gangue” e mais difícil ainda contá-los. Outros estudos sustentam que não se pode atribuir às gangues a maioria dos crimes da região (Standing, 2005).",
+  "k018": "Desde o fim do apartheid, a quantidade de gangues ficou relativamente estável, enquanto a quantidade de crimes <strong>subiu e caiu muito</strong> de um ano para outro.",
+  "k019": "Para Standing (2005), isso sugere que a ideia de que as gangues causam a maioria dos crimes não vem da evidência, e sim do discurso político.",
+  "k020": "As estimativas de quantas pessoas integram gangues em Cape Flats (entre 80.000 e 100.000, segundo números citados por Kinnes, 2000, e Pinnock, 1984) não são recentes e devem ser lidas com cuidado.",
+  "k021": "Mitchells Plain",
+  "k022": "O estudo foi feito em Mitchells Plain, uma das maiores comunidades construídas só para abrigar famílias removidas à força da Cidade do Cabo pela Lei de Áreas de Grupo (<em>Group Areas Act</em>). O governo do apartheid a criou nos anos 1970 como um bairro “Coloured”.",
+  "k023": "Hoje, <strong>91%</strong> da sua população é racializada como “Coloured” (Cidade do Cabo, 2011). As famílias continuam preocupadas com a violência das gangues (Hoosain, 2018).",
+  "k024": "Sobre a palavra “Coloured”",
+  "k025": "É uma categoria racial criada pelo apartheid para pessoas de ascendência mista. Muitos a consideram ofensiva e uma forma de “desafricanizar” a identidade de povos indígenas sul-africanos; outros a reapropriaram com um sentido positivo, e não há uma alternativa aceita.",
+  "k026": "O estudo a usa, mesmo não sendo ideal, para nomear as experiências e os desafios particulares das pessoas racializadas assim.",
+  "k027": "A resposta do Estado",
+  "k028": "A seção 4 da Lei de Prevenção do Crime Organizado de 1998 (POCA) tornou crime pertencer a uma gangue de rua. Ela se inspirou em duas leis dos Estados Unidos: a RICO (1970) e a lei STEP da Califórnia (1988).",
+  "k029": "No centro dessa política está a ideia de que as gangues são algo alheio que é preciso <strong>“tirar”</strong> para que a sociedade melhore.",
+  "k030": "Sem uma definição clara do que é uma gangue, essa política pode acabar criminalizando os homens “Coloured” da classe trabalhadora, que já estão sobrerrepresentados nas prisões.",
+  "k031": "18% e 9%",
+  "k032": "As pessoas “Coloured” eram 18% da população carcerária e cerca de 9% da população do país (Standing, 2005). Além disso, as prisões já estão superlotadas.",
+  "k033": "Dados de 2005, citados no relatório.",
+  "k034": "Os especialistas concordam que as políticas deveriam mirar o desenvolvimento geral dos bairros: moradia, saúde, mobilidade, educação (Jensen, 2010; Standing, 2005).",
+  "k035": "Mas as ideias de quem vive o problema quase nunca são levadas em conta. Por isso a pergunta do estudo foi: <strong>em que se parecem e em que se diferenciam as visões de uma pessoa da comunidade e de um ex-membro de uma gangue sobre como prevenir a violência?</strong>",
+  "k036": "Parte 2 · Quem fala",
+  "k037": "Dois casos, dois lugares no bairro",
+  "k038": "As duas pessoas são adultas, moram em Mitchells Plain e conhecem a violência das gangues de perto há pelo menos cinco anos. Foram escolhidas de propósito porque suas experiências são muito diferentes.",
+  "k039": "<i></i>Caso 1",
+  "k040": "Uma líder comunitária",
+  "k041": "Tem um papel de liderança entre os vizinhos e fala como mãe e como vizinha: das escolas, da polícia e de como se convive com as gangues.",
+  "k042": "<i></i>Caso 2",
+  "k043": "Um ex-membro de uma gangue",
+  "k044": "Nasceu e cresceu em Mitchells Plain, entrou para uma gangue ainda jovem e se afastou há pelo menos um ano. Diz que vem de uma família com bons valores e que é quem é pelas decisões que tomou.",
+  "k045": "Para proteger a identidade dessas pessoas, esta página não usa nomes nem pseudônimos e omite detalhes pessoais. As citações são traduções do inglês; abaixo de cada uma você pode ver o original tal como aparece no relatório.",
+  "k046": "Parte 3 · Dois olhares",
+  "k047": "Tema por tema, lado a lado",
+  "k048": "As entrevistas não tiveram as mesmas perguntas, mas giraram em torno dos mesmos temas.",
+  "k049": "Por que se entra",
+  "k050": "Conviver",
+  "k051": "Polícia",
+  "k052": "Educação",
+  "k053": "Trabalho e pobreza",
+  "k054": "Religião",
+  "k055": "O que faria falta",
+  "k056": "<i></i>Líder comunitária",
+  "k057": "<i></i>Ex-membro",
+  "k058": "Tema 01",
+  "k059": "Por que os jovens entram para uma gangue",
+  "k060": "<i></i>Líder comunitária",
+  "k061": "Para ela, a violência não é algo com que se nasce: <strong>se aprende no ambiente</strong>. Se o pai está numa gangue, às vezes o filho segue o mesmo caminho, porque “não há nada para ele lá fora”. Os jovens buscam suprir uma necessidade, material ou afetiva.",
+  "k062": "“Estão procurando alguma coisa. Não… talvez procurem dinheiro. Talvez procurem amizades. Talvez procurem o que não têm em casa…, procuram algo com que se sentir à vontade, e é assim que atraem os garotos.”",
+  "k063": "Original em inglês",
+  "k064": "<i></i>Ex-membro",
+  "k065": "Ele também fala de algo que se herda. Chama isso de <strong>maldição geracional</strong> e acredita que a família sozinha não basta para quebrá-la.",
+  "k066": "“As crianças começam a se envolver com a mesma coisa: é uma maldição geracional. Para quebrar esse ciclo, o governo precisa intervir, ou as igrejas precisam intervir, ou as empresas privadas e as organizações. Senão, nunca vamos sair dessa. Senão, essa maldição vai cair sobre o Cabo Ocidental para sempre.”",
+  "k067": "Original em inglês",
+  "k068": "<b>Em comum:</b> os dois veem um ciclo que se repete entre gerações e que nasce do ambiente, não das pessoas.",
+  "k069": "Tema 02",
+  "k070": "Conviver: nem rejeição nem aceitação",
+  "k071": "<i></i>Líder comunitária",
+  "k072": "Ela não aprova o que as gangues fazem, mas descreve um <strong>respeito negociado</strong>: todos se conhecem desde pequenos, porque os membros das gangues também nasceram e cresceram no bairro. Os conflitos mais fortes, diz ela, aparecem quando uma gangue entra no território de outra.",
+  "k073": "“Então somos uma comunidade unida. Sabemos quando nos envolver e quando dar um passo atrás. Há muito respeito dos gângsteres e da vizinhança… É isso que fazemos, porque nós também os protegemos e eles protegem o nosso território, mesmo enquanto dormimos.”",
+  "k074": "Original em inglês",
+  "k075": "<i></i>Ex-membro",
+  "k076": "Falou da sua vida na gangue e de coisas que fez para ganhar status e respeito, das quais diz <strong>não ter orgulho</strong>. Hoje não participa mais de atividades como a venda de drogas.",
+  "k077": "Também disse que adora compartilhar e ajudar a comunidade no que pode, e que quer ser lembrado como alguém que fez o bem. Entre a gangue e o bairro há desacordo, mas também cuidado.",
+  "k078": "<b>Em comum:</b> a relação entre a comunidade e as gangues é uma trama de vínculos, não uma fronteira entre “eles” e “nós”.",
+  "k079": "Tema 03",
+  "k080": "Polícia e justiça: desconfiança",
+  "k081": "<i></i>Líder comunitária",
+  "k082": "Quando querem denunciar algo, como a venda de drogas perto de uma escola, <strong>preferem não ir à delegacia local</strong> e buscam outros caminhos que protejam sua segurança e seu anonimato.",
+  "k083": "“…não vamos a esta delegacia, onde todo mundo os conhece.”",
+  "k084": "Original em inglês",
+  "k085": "Enquanto isso, as vizinhas cuidam umas das outras: as mães intervêm quando uma briga envolve seus filhos, antes que a violência se espalhe, e há uma ronda de mulheres que percorre o bairro à noite.",
+  "k086": "<i></i>Ex-membro",
+  "k087": "Descreveu <strong>maus-tratos da unidade antigangues</strong> para tirar informações de pessoas que supõem ligadas a gangues. Ele faz uma distinção: a polícia municipal não bate dessa forma, mas ele a considera ineficaz e difícil de lidar.",
+  "k088": "Da prisão, lembra que as drogas entravam pelos próprios guardas. Para ele, a solução é <strong>“cortar o capital”</strong>, o dinheiro da droga, mas falar com a polícia não é seguro, porque ela não garante proteção.",
+  "k089": "“…essa informação eu não dou a um policial, porque eles não podem me dar proteção.”",
+  "k090": "Original em inglês",
+  "k091": "<b>Em comum:</b> os dois veem uma polícia que não protege quem colabora e um sistema mais voltado para a punição do que para a reabilitação.",
+  "k092": "Tema 04",
+  "k093": "Educação: escolas, oficinas e um lugar para onde ir",
+  "k094": "<i></i>Líder comunitária",
+  "k095": "Faltam escolas e as salas estão superlotadas. Ela valoriza um programa do governo em que educadores vão às casas ensinar as crianças pequenas, porque assim elas não precisam atravessar áreas violentas. Terminar o ensino médio também não basta: muitos vão trabalhar por causa da pobreza em casa.",
+  "k096": "“Não há recursos aqui para os jovens. Não há um centro de juventude… […] Não há recursos aqui, por isso eles estão entrando nas drogas e coisas assim. Não há trabalho.”",
+  "k097": "Original em inglês",
+  "k098": "<i></i>Ex-membro",
+  "k099": "Para ele, a educação é fundamental, sobretudo as <strong>atividades extracurriculares</strong> em que se aprendem ofícios. Quando uma mãe não consegue cuidar dos filhos, as crianças acabam buscando um jeito de sobreviver por conta própria.",
+  "k100": "“Oficinas com eles… atividades depois da escola para que as crianças possam ler e escrever, e depois aprender a fazer coisas com as mãos.”",
+  "k101": "Original em inglês",
+  "k102": "<b>Em comum:</b> educação formal e informal, com espaços fora do horário escolar para aprender habilidades.",
+  "k103": "Tema 05",
+  "k104": "Trabalho e pobreza",
+  "k105": "<i></i>Líder comunitária",
+  "k106": "Com tanto desemprego, as gangues atraem porque <strong>oferecem renda</strong>, sobretudo na venda de drogas. Mas ela insiste que a pobreza é uma circunstância, não uma característica das pessoas.",
+  "k107": "“Este não é um bairro pobre, porque eu não acho que somos pobres. Não somos pobres, são só as circunstâncias de cada casa… a minha gente acha que é pobre, mas não é.”",
+  "k108": "Original em inglês",
+  "k109": "<i></i>Ex-membro",
+  "k110": "Coloca a <strong>fome</strong> no centro: se as pessoas tivessem comida suficiente, não precisariam entrar para uma gangue para sobreviver. E reclama de um governo que não cumpre: os pagamentos para as crianças e as pensões não chegam a tempo, e ele sente que das comunidades “Coloured” se exige o cumprimento das regras com mais rigor.",
+  "k111": "“…porque a única forma de quebrar isso é com comida: a comida é a principal fonte da violência.”",
+  "k112": "Original em inglês",
+  "k113": "<b>Em comum:</b> a falta de trabalho e de recursos empurra para as gangues, e os dois sentem que o Estado investe menos no seu bairro do que em outros.",
+  "k114": "Tema 06",
+  "k115": "Religião: um limite que se respeita",
+  "k116": "<i></i>Líder comunitária",
+  "k117": "Na entrevista dela, a religião não apareceu como tema próprio.",
+  "k118": "<i></i>Ex-membro",
+  "k119": "As gangues <strong>respeitam os grupos religiosos</strong>: esperam que terminem suas atividades antes de brigar e não se metem com um jovem que participa deles.",
+  "k120": "“Eles percebem quando você é religioso e respeitam isso, não se metem com você… Respeitam o pessoal da igreja e os muçulmanos, porque pelo menos eles têm esse pouco de humanidade, porque todo mundo tem que correr para Deus: você não pode ficar sozinho, precisa de uma conexão espiritual com alguém para seguir em frente na vida.”",
+  "k121": "Original em inglês",
+  "k122": "<b>Uma diferença:</b> as organizações religiosas aparecem como um espaço protegido apenas no olhar do ex-membro.",
+  "k123": "Tema 07",
+  "k124": "Se eles fossem o governo",
+  "k125": "<i></i>Líder comunitária",
+  "k126": "Ela daria <strong>trabalho e formação fora da prisão</strong>. Para ela, a prisão não é a solução: há talento que nunca teve onde se desenvolver. Entre outros exemplos de trabalho, mencionou o exército.",
+  "k127": "“…se eu fosse o governo, eu adoraria fazer isso: colocá-los em algum lugar que não seja a prisão, para que tenham liberdade para aprender […] porque eu acho que tem muita gente aqui realmente talentosa, mas que não tem as habilidades nem um lugar para ir; não sabem como nem onde, esse é o problema.”",
+  "k128": "Original em inglês",
+  "k129": "<i></i>Ex-membro",
+  "k130": "Ele pede que <strong>muitos atores intervenham ao mesmo tempo</strong>: o governo, as igrejas, as empresas e as organizações. E propõe atacar o dinheiro que sustenta as gangues, em vez de só perseguir seus membros.",
+  "k131": "Oficinas, comida e recursos que cheguem a tempo: suas propostas miram as causas, não os sintomas.",
+  "k132": "<b>Em comum:</b> nenhum dos dois propõe mais punição. Os dois pedem oportunidades, e esse é o ponto de partida do que vem a seguir.",
+  "k133": "O que aparece ao juntar os dois olhares",
+  "k134": "False Bay vista da praia de Monwabisi, no litoral de Cape Flats.",
+  "k135": "Foto: <a href=\"https://commons.wikimedia.org/wiki/File:Monwabisi_Beach_Resort,_False_Bay.jpg\">Julie Anne Workman</a>, <a href=\"https://creativecommons.org/licenses/by-sa/3.0/deed.pt\">CC BY-SA 3.0</a>.",
+  "k136": "Parte 4 · O que eles compartilham",
+  "k137": "Três problemas de fundo, ligados entre si",
+  "k138": "Ao juntar as duas entrevistas com a observação no bairro e a análise de documentos, aparecem três problemas que se alimentam entre si. Ao redor, uma polícia em que ninguém confia.",
+  "k139": "<i class=\"r-edu\"></i>Acesso à educação",
+  "k140": "Formal e informal. O estudo propõe investir em mais infraestrutura educacional, abrir oportunidades de estudo depois do ensino médio e oferecer atividades extracurriculares para aprender novas habilidades.",
+  "k141": "<i class=\"r-job\"></i>Desemprego",
+  "k142": "Criar trabalho não só para a população em geral, mas também como parte de um processo integral de saída para quem deixa uma gangue, com alternativas reais para começar outra vida.",
+  "k143": "<i class=\"r-ineq\"></i>Desigualdade de recursos e investimento",
+  "k144": "A comunidade sente que os bairros vizinhos recebem mais recursos e não vivem sob a mesma exigência de cumprir as regras. Propõe-se destinar recursos com urgência à educação, ao emprego e ao combate à falta de alimentos.",
+  "k145": "<i class=\"r-police\"></i>Ao redor: a polícia",
+  "k146": "Uma polícia em que não se confia para denunciar nem para dar informações, e um sistema que prioriza a punição sobre a reabilitação. O estudo propõe rever o seu funcionamento e dar prioridade à reabilitação.",
+  "k147": "Parte 5 · O que significa",
+  "k148": "As gangues não vêm de fora",
+  "k149": "Nasceram no bairro",
+  "k150": "A maioria de quem integra gangues nasceu e cresceu na comunidade. Por isso há respeito negociado e certo cuidado mútuo, mesmo havendo desacordo.",
+  "k151": "“Tirá-las” não basta",
+  "k152": "Tratar as gangues como algo alheio que precisa ser eliminado ignora essa trama social e os motivos pelos quais as pessoas entram para uma gangue.",
+  "k153": "Causas, não sintomas",
+  "k154": "Prevenir a violência exige atender ao contexto socioeconômico: educação, trabalho e recursos, em vez de políticas superficiais.",
+  "k155": "Reabilitar antes de punir",
+  "k156": "O estudo conclui que a polícia e o sistema judicial priorizam a punição sobre a reabilitação, e que muitas vezes não cumprem as leis que deveriam fazer cumprir.",
+  "k157": "“Talvez eles procurem o que não têm em casa.”",
+  "k158": "“As crianças começam a se envolver com a mesma coisa: é uma maldição geracional.”",
+  "k159": "Ela olha a partir do bairro que convive com as gangues; ele, de dentro. Ela diz que os jovens entram porque procuram algo que não encontram em outro lugar. Ele diz que, se ninguém intervier, o ciclo passa de pais para filhos.",
+  "k160": "De lugares opostos, chegam ao mesmo ponto: prevenir é chegar antes, com aquilo que hoje os jovens vão buscar numa gangue.",
+  "k162": "Caderno de campo",
+  "k163": "Mitchells Plain · 2023",
+  "k164": "Método",
+  "k165": "Como foi feito",
+  "k166": "2 entrevistas, ~60 min cada",
+  "k167": "Estudo de casos comparativo, exploratório e qualitativo. Cada pessoa é um “caso”: foram escolhidos dois casos extremos por suas experiências únicas (Yin, 2014), para comparar seus olhares sobre a prevenção.",
+  "k168": "Os temas que surgiram em cada entrevista",
+  "k169": "Assim ficou organizada a análise temática do relatório. Toque em um tema para ler o resumo.",
+  "k170": "codificado no Atlas.ti",
+  "k171": "Desenho e participantes",
+  "k172": "<strong>Três fontes, trianguladas:</strong> duas entrevistas semiestruturadas de cerca de 60 minutos, observação participante em Mitchells Plain e análise de documentos (políticas públicas sobre gangues e comunicados do governo).",
+  "k173": "<strong>Amostragem intencional.</strong> Critérios de inclusão: morar em Mitchells Plain há pelo menos 5 anos, ter estado exposto à violência das gangues (direta ou indiretamente) por pelo menos 5 anos, ter 18 anos ou mais, e ser ex-membro de uma gangue (fora dela há pelo menos um ano) ou uma pessoa da comunidade com um papel de liderança.",
+  "k174": "Pelas diferenças entre as duas pessoas, as perguntas não foram as mesmas, mas as duas entrevistas percorreram os mesmos temas.",
+  "k175": "Durante a observação participante, mantive um diário de campo com as características físicas, culturais e sociais do bairro e uma seção de reflexividade.",
+  "k176": "Análise",
+  "k177": "As entrevistas foram gravadas em áudio, transcritas com o Pinpoint (Google) e codificadas no Atlas.ti com análise temática.",
+  "k178": "Primeiro foram identificadas as ideias relevantes de cada entrevista, sem um esquema rígido (Kawulich e Holland, 2012); depois elas foram agrupadas em temas e padrões sobre a prevenção da violência.",
+  "k179": "Os documentos foram analisados com o mesmo enfoque temático. Na observação, relacionou-se o comportamento sociocultural com o ambiente físico (Kawulich, 2005).",
+  "k180": "Ética e cuidado com os dados",
+  "k181": "O estudo foi aprovado pelo comitê de ética em pesquisa do Departamento de Serviço Social e Desenvolvimento da University of Cape Town antes do início do trabalho de campo.",
+  "k182": "As duas pessoas assinaram um termo de consentimento informado. Foram usados pseudônimos e os dados foram desidentificados durante a análise. Como agradecimento pelo seu tempo, foi oferecido um almoço durante a entrevista.",
+  "k183": "Falar desses temas pode ser doloroso: o espaço, a autonomia e o conforto de cada participante foram respeitados o tempo todo.",
+  "k184": "<strong>Nesta página</strong> não há nomes nem pseudônimos, nem detalhes que permitam reconhecer alguém: foram omitidos dados pessoais, lugares específicos e relatos sobre fatos pontuais. As citações são traduções próprias, com o original do relatório abaixo. Não são publicadas gravações nem transcrições.",
+  "k185": "Reflexividade",
+  "k186": "Como estrangeiro latino-americano, não compartilho a experiência de vida da comunidade com que trabalhei, ainda que haja semelhanças, e isso pode ter influenciado cada etapa da pesquisa. Além disso, minha leitura do tema foi marcada pela literatura acadêmica, que em boa parte foi escrita de fora, por pessoas que não vivem os problemas das gangues.",
+  "k187": "Limitações",
+  "k188": "A amostra é muito pequena e foi escolhida de forma intencional, então os resultados não podem ser generalizados.",
+  "k189": "O estudo se concentrou em pessoas adultas e pode deixar de fora o olhar dos jovens, que são os mais expostos.",
+  "k190": "Também foram feitos dois grupos focais com adultos de Mitchells Plain, mas, por falta de tempo, eles não foram incluídos na análise.",
+  "k191": "Referências",
+  "k192": "Axster, S., Danewid, I., Goldstein, A., Mahmoudi, M., Tansel, C. B. e Wilcox, L. (2021). Colonial lives of the carceral archipelago: Rethinking the neoliberal security state. <em>International Political Sociology</em>, 15(3), 415–439.",
+  "k194": "City of Cape Town (2013). <em>2011 Census suburb: Mitchells Plain</em>. Strategic Development Information and GIS Department. (Dados do censo de 2011.)",
+  "k196": "Gastrow, P. (1998). <em>Organised crime in South Africa: An assessment of its nature and origins</em> (Monografia 28). Institute for Security Studies.",
+  "k200": "Kinnes, I. (2000). <em>From urban street gangs to criminal empires: The changing face of gangs in the Western Cape</em> (Monografia 48). Institute for Security Studies.",
+  "k203": "Patton, M. Q. (1990). <em>Qualitative evaluation and research methods</em> (2. ed.). SAGE.",
+  "k206": "van der Linde, D. C. (2018). <em>Criminal gang activities: A critical and comparative analysis of the statutory framework under South African criminal law</em> [Tese de doutorado, LLD]. Stellenbosch University.",
+  "k207": "van der Westhuizen, M. e Gawulayo, S. (2021). Youths in gangs on the Cape Flats: if not in gangs, then what? <em>Social Work</em>, 57(1), 118–132.",
+  "k208": "Yin, R. K. (2009). <em>Case study research: Design and methods</em> (4. ed.). SAGE.",
+  "k209": "Código no GitHub",
+  "k210": "Baseado no relatório final “Insights into Gang-based Violence Prevention” (junho de 2023), um Directed Study Project do programa Macalester–Pomona–Swarthmore na University of Cape Town, com a orientação de Shanaaz Hoosain (Departamento de Serviço Social e Desenvolvimento).",
+  "k211": "Fotos do Wikimedia Commons, com licenças abertas: NASA / ISS (domínio público) e Julie Anne Workman (CC BY-SA 3.0). Nenhuma é de Mitchells Plain nem mostra as pessoas do estudo.",
+  "k212": "Obrigado às duas pessoas que compartilharam suas experiências e à comunidade de Mitchells Plain pela sua abertura.",
+  "k193": "Baderoon, G. (2018). Surplus, excess, dirt: slavery and the production of disposability in South Africa. <em>Social Dynamics</em>, 44(2), 257–272.",
+  "k195": "Eisner, E. W. (1991). <em>The enlightened eye: Qualitative inquiry and the enhancement of educational practice</em>. Macmillan.",
+  "k197": "Hoosain, S. (2018). Decolonising social work research with families experiencing intergenerational trauma. <em>Southern African Journal of Social Work and Social Development</em>, 30(1).",
+  "k198": "Jensen, S. (2010). The security and development nexus in Cape Town: War on gangs, counterinsurgency and citizenship. <em>Security Dialogue</em>, 41(1), 77–97.",
+  "k199": "Kawulich, B. B. (2005). Participant observation as a data collection method. <em>Forum: Qualitative Social Research</em>, 6(2), art. 43.",
+  "k201": "Krefting, L. (1991). Rigor in qualitative research: The assessment of trustworthiness. <em>American Journal of Occupational Therapy</em>, 45(3), 214–222.",
+  "k202": "Leggett, T. (2004). Still marginal: Crime in the coloured community. <em>South African Crime Quarterly</em>, 7.",
+  "k204": "Pinnock, D. (1984). <em>The brotherhoods: Street gangs and state control in Cape Town</em>. David Philip.",
+  "k205": "Standing, A. (2005). The threat of gangs and anti-gangs policy: Policy discussion paper. <em>Institute for Security Studies Papers</em>, 116.",
+  "k213": "Toque em cada problema para ver o que o estudo propõe."
+ },
+ "attr": {
+  "a_img_iss": "Vista do espaço da península do Cabo: a cidade, a planície de Cape Flats e as duas baías.",
+  "a_themes_nav": "Temas",
+  "a_img_bay": "Panorâmica da baía, com ondas, um píer e montanhas sob nuvens.",
+  "a_roots": "Diagrama: educação, desemprego e desigualdade no investimento público, ligados entre si, cercados pela desconfiança na polícia.",
+  "a_coda": "Fechamento"
+ }
+}

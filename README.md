@@ -24,6 +24,15 @@ python3 -m http.server 8768 --directory site
 - `tools/og.html`: fuente de la imagen para redes (`site/og.png`); el comando para regenerarla está en el archivo.
 - `wrangler.jsonc`: configuración de Cloudflare.
 
+## Idiomas
+
+La página está en español, portugués e inglés, con un selector ES | PT | EN arriba y en el pie. El idioma inicial sale de `?desde=es|pt|en`, el mismo parámetro que usa el portfolio para el botón "Volver"; sin parámetro, español.
+
+- `site/index.html` tiene el texto en español, y cada elemento traducible lleva una clave `data-i18n`.
+- `site/i18n/es.json`, `pt.json` y `en.json` tienen los textos de cada idioma, incluidos los de los gráficos y el título y la descripción para redes.
+- En inglés, las citas son el original exacto del reporte. En español y portugués, son traducciones con el original debajo.
+- Después de editar el español en `index.html`, correr `python3 tools/i18n_extract.py` para actualizar `es.json`; el script avisa qué claves les faltan a `pt.json` y `en.json`.
+
 ## Publicación
 
 Cloudflare Workers con assets estáticos, igual que los otros proyectos del portfolio: con el repositorio conectado a Cloudflare, cada push a `main` publica la carpeta `site/` tal cual, sin build. El dominio es `cape-town.emanuelotazu.com`.
