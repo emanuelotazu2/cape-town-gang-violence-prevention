@@ -1,6 +1,13 @@
 {
  "html": {
   "k001": "Dos miradas · Ciudad del Cabo",
+  "k214": "Índice",
+  "k215": "Portada",
+  "k216": "Contexto",
+  "k217": "Quién habla",
+  "k218": "Dos miradas",
+  "k219": "Lo que comparten",
+  "k220": "Método",
   "k002": "Entrevista 1 · Líder comunitaria",
   "k003": "“Tal vez buscan lo que no tienen en la casa.”",
   "k004": "Entrevista 2 · Ex miembro de una pandilla",
@@ -214,6 +221,7 @@
   "k212": "Gracias a las dos personas que compartieron sus experiencias y a la comunidad de Mitchells Plain por su apertura."
  },
  "attr": {
+  "a_toc": "Índice de la página",
   "a_img_iss": "Vista desde el espacio de la península del Cabo: la ciudad, la llanura de Cape Flats y las dos bahías.",
   "a_themes_nav": "Temas",
   "a_img_bay": "Panorámica de la bahía, con olas, un muelle y montañas bajo nubes.",

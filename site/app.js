@@ -86,7 +86,14 @@
     updateBack();
     return load(l).then(apply)
       .catch(() => { /* keep the page as served (Spanish) */ })
-      .finally(() => root.classList.remove("i18n-wait"));
+      .finally(() => {
+        root.classList.remove("i18n-wait");
+        // a shared link to a chapter (#contexto, #tema-policia…): land there once the text is in place
+        if (first && location.hash.length > 1) {
+          const t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+          if (t) requestAnimationFrame(() => t.scrollIntoView({ behavior: "instant", block: "start" }));
+        }
+      });
   }
 
   document.querySelectorAll(".lang-switch button").forEach((b) => {
@@ -331,4 +338,41 @@
   })();
 
   setLang(lang, true);
+  /* ---------- page index ---------- */
+  const toc = document.getElementById("toc");
+  if (toc) {
+    const btn = toc.querySelector(".toc-btn");
+    const links = [...toc.querySelectorAll(".toc-list a")];
+    const secs = links.map((a) => document.getElementById(a.hash.slice(1)));
+    const bar = document.querySelector(".toc-progress i");
+    const isOpen = () => toc.classList.contains("open");
+    function close(refocus) {
+      toc.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+      if (refocus) btn.focus();
+    }
+    btn.addEventListener("click", () => {
+      if (isOpen()) return close(false);
+      toc.classList.add("open");
+      btn.setAttribute("aria-expanded", "true");
+      (links.find((a) => a.hasAttribute("aria-current")) || links[0]).focus();
+    });
+    links.forEach((a) => a.addEventListener("click", () => close(false)));
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && isOpen()) close(true); });
+    document.addEventListener("click", (e) => { if (isOpen() && !toc.contains(e.target)) close(false); });
+    let queued = false;
+    function update() {
+      queued = false;
+      const line = innerHeight * 0.35;
+      let cur = 0;
+      secs.forEach((s, i) => { if (s && s.getBoundingClientRect().top <= line) cur = i; });
+      links.forEach((a, i) => { if (i === cur) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current"); });
+      const max = document.documentElement.scrollHeight - innerHeight;
+      if (bar) bar.style.transform = `scaleX(${max > 0 ? Math.min(1, scrollY / max) : 0})`;
+    }
+    const queue = () => { if (!queued) { queued = true; requestAnimationFrame(update); } };
+    addEventListener("scroll", queue, { passive: true });
+    addEventListener("resize", queue);
+    update();
+  }
 })();

@@ -36,7 +36,20 @@
   </div>
 </header>
 
-<section class="hero" aria-labelledby="h1">
+<div class="toc-progress" aria-hidden="true"><i></i></div>
+<nav class="toc" id="toc" aria-label="Índice de la página" data-i18n-attr="aria-label:a_toc">
+  <button type="button" class="toc-btn" aria-expanded="false" aria-controls="toc-list"><span class="toc-ico" aria-hidden="true"></span><span data-i18n="k214">Índice</span></button>
+  <ol class="toc-list" id="toc-list">
+    <li><a href="#portada" data-i18n="k215">Portada</a></li>
+    <li><a href="#contexto" data-i18n="k216">Contexto</a></li>
+    <li><a href="#quienes" data-i18n="k217">Quién habla</a></li>
+    <li><a href="#miradas" data-i18n="k218">Dos miradas</a></li>
+    <li><a href="#comparten" data-i18n="k219">Lo que comparten</a></li>
+    <li><a href="#metodo" data-i18n="k220">Método</a></li>
+  </ol>
+</nav>
+
+<section class="hero" id="portada" aria-labelledby="h1">
   <div class="hero-split">
     <div class="half h-l">
       <p class="role" data-i18n="k002">Entrevista 1 · Líder comunitaria</p>
@@ -132,7 +145,7 @@
 </section>
 
 <!-- ============ 2. LAS DOS PERSONAS ============ -->
-<section class="people wrap-wide" aria-labelledby="t2">
+<section class="people wrap-wide" id="quienes" aria-labelledby="t2">
   <div class="wrap">
     <p class="flag" data-i18n="k036">Parte 2 · Quiénes hablan</p>
     <h2 id="t2" data-i18n="k037">Dos casos, dos lugares en el barrio</h2>
